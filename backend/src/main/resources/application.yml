@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql:///${DB_NAME:promptwars-db}?cloudSqlInstance=${GCP_CLOUD_SQL_INSTANCE:team-collaboration-app-project:us-central1:promptwars-db}&socketFactory=com.google.cloud.sql.postgres.SocketFactory&enableIamAuth=${DB_ENABLE_IAM_AUTH:false}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:root}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+jwt:
+  secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+  expiration: 86400000
