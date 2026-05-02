@@ -40,8 +40,8 @@ class TaskServiceTest {
         mockTask = Task.builder()
                 .id(taskId)
                 .title("Test Task")
-                .status("TODO")
-                .priority("HIGH")
+                .status(com.promptwars.teamcollab.models.TaskStatus.TODO)
+                .priority(com.promptwars.teamcollab.models.TaskPriority.HIGH)
                 .teamId(teamId)
                 .build();
     }
